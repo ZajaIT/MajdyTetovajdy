@@ -1630,6 +1630,557 @@ visibility: visible;
 pointer-events: auto;
   }
 }
+    /* =========================================
+   TABLET RESPONSIVE – 601 až 1024 px
+   ========================================= */
+
+@media (min-width: 601px) and (max-width: 1024px) {
+
+  /* ZÁKLADNÍ NASTAVENÍ */
+
+  body {
+    padding-top: 100px;
+  }
+
+  section {
+    padding: 50px 30px;
+  }
+
+  section[id],
+  #about,
+  #tattoo,
+  #black-tattoo,
+  #cover-tattoo {
+    scroll-margin-top: 200px;
+  }
+
+  /* HEADER A NAVIGACE */
+
+  .header-inner {
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 15px 10px;
+    min-height: 100px;
+  }
+
+  nav {
+    width: 100%;
+  }
+
+  nav > ul {
+    justify-content: center;
+    align-items: center;
+    gap: clamp(10px, 2vw, 22px);
+  }
+
+  nav li {
+    font-size: clamp(11px, 1.5vw, 14px);
+    letter-spacing: 1px;
+    white-space: nowrap;
+  }
+
+  .tattoo-submenu {
+    min-width: 210px;
+  }
+
+  .tattoo-submenu li {
+    font-size: 11px;
+  }
+
+  .social-icons {
+    position: static;
+    transform: none;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .social-icons a {
+    font-size: 25px;
+  }
+
+  /* DOVOLENÁ */
+
+  .holiday-banner {
+    top: 100px;
+  }
+
+  .holiday-banner img {
+    max-height: 65px;
+  }
+
+  /* HERO */
+
+  .hero {
+    width: 100%;
+    height: auto;
+    min-height: 75vh;
+    margin-top: 75px;
+    padding: 50px 35px;
+    background-size: cover;
+    background-position: right center;
+    align-items: center;
+  }
+
+  .hero-content {
+    width: 100%;
+    margin-top: 0;
+    padding-left: 0;
+    text-align: left;
+  }
+
+  .hero h1 {
+    font-size: clamp(36px, 5.5vw, 56px);
+    letter-spacing: 1px;
+    line-height: 1.15;
+  }
+
+  .hero-location {
+    font-size: 15px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .hero-subtext {
+    max-width: 48%;
+    line-height: 1.7;
+  }
+
+  .btn {
+    padding: 13px 30px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-top: 25px;
+  }
+
+  /* NADPISY SEKCÍ */
+
+  .section-title {
+    margin-bottom: 40px;
+  }
+
+  .section-title h2 {
+    font-size: 34px;
+    letter-spacing: 2px;
+  }
+
+  .section-title span {
+    font-size: 12px;
+  }
+
+  /* O MNĚ */
+
+  .about {
+    grid-template-columns: minmax(0, 0.8fr)
+                           minmax(0, 1.2fr);
+    gap: 30px;
+    align-items: center;
+    margin-top: 0;
+  }
+
+  .about-img-desktop {
+    display: block;
+  }
+
+  .about-img-mobile {
+    display: none;
+  }
+
+  .about img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .about h3 {
+    font-size: 27px;
+    margin-bottom: 20px;
+  }
+
+  .about p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  /* GALERIE TETOVÁNÍ */
+
+  .gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 20px;
+  }
+
+  .gallery img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: contain;
+  }
+
+  #tattoo .section-title:not(:first-child) {
+    margin-top: 50px;
+  }
+
+  /* COVER – PŘEDĚLÁVKY */
+
+  .gallery.cover-gallery {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    align-items: start;
+    gap: 14px;
+  }
+
+  .gallery.cover-gallery img:nth-child(n) {
+    grid-column: span 2;
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+  }
+
+  .gallery.cover-gallery img:nth-last-child(2) {
+    grid-column: 2 / span 2;
+  }
+
+  .gallery.cover-gallery img:last-child {
+    grid-column: 4 / span 2;
+  }
+
+  /* PIERCING */
+
+  #piercing .gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  #piercing .gallery img:nth-child(n) {
+    grid-column: auto;
+  }
+
+  /* RECENZE */
+
+  .reviews-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .review-card {
+    padding: 24px;
+  }
+
+  .review-card p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .reviews-rating {
+    margin-bottom: 35px;
+  }
+
+  .rating-score {
+    font-size: 38px;
+  }
+
+  .stars {
+    font-size: 32px;
+  }
+
+  .reviews-button {
+    margin-top: 25px;
+  }
+
+  /* CENÍK */
+
+  .pricing-box {
+    width: 100%;
+    max-width: 700px;
+    padding: 30px;
+    margin-top: 20px;
+  }
+
+  .price-row {
+    gap: 20px;
+    align-items: center;
+    font-size: 14px;
+  }
+
+  .price-row strong {
+    flex-shrink: 0;
+  }
+
+  .pricing-note {
+    font-size: 13px;
+  }
+
+  /* DÁRKOVÉ POUKAZY */
+
+  #vouchers {
+    padding: 50px 30px;
+  }
+
+  .voucher-section {
+    grid-template-columns: minmax(0, 0.85fr)
+                           minmax(0, 1.15fr);
+    gap: 30px;
+    padding: 30px;
+  }
+
+  .voucher-image {
+    display: flex;
+  }
+
+  .voucher-image img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+  }
+
+  .voucher-image-mobile {
+    display: none;
+  }
+
+  .voucher-content h2 {
+    font-size: clamp(27px, 4vw, 38px);
+    letter-spacing: 1px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+  }
+
+  .voucher-content p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .voucher-details {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin: 25px 0;
+  }
+
+  .voucher-detail {
+    padding: 14px 5px;
+  }
+
+  .voucher-detail strong {
+    font-size: 14px;
+  }
+
+  .voucher-note {
+    padding-left: 14px;
+    margin-bottom: 25px;
+  }
+
+  .voucher-btn {
+    max-width: 100%;
+    padding: 12px 16px;
+    gap: 12px;
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+
+  /* INFORMACE */
+
+  .info-content {
+    width: 100%;
+  }
+
+  .info-box {
+    padding: 28px;
+    margin-bottom: 25px;
+  }
+
+  .info-content h3 {
+    font-size: 20px;
+    letter-spacing: 1.5px;
+  }
+
+  .info-content p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .qr-payment {
+    margin-top: 25px;
+  }
+
+  .qr-payment img {
+    width: 130px;
+  }
+
+  /* KONTAKT */
+
+  #contact {
+    overflow: hidden;
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+
+  .contact-bg {
+    width: 100%;
+    height: 100%;
+    top: 50%;
+    background-size: contain;
+  }
+
+  .contact {
+    width: 100%;
+    max-width: 650px;
+    padding: 35px;
+    margin: 20px auto 0;
+  }
+
+  .contact-links h3 {
+    font-size: 20px;
+    letter-spacing: 1.5px;
+  }
+
+  .contact-links p {
+    font-size: 15px;
+    margin-bottom: 24px;
+    overflow-wrap: anywhere;
+  }
+
+  .contact-social {
+    margin-top: 30px;
+  }
+
+  .contact-social a {
+    font-size: 32px;
+  }
+
+  /* FOOTER */
+
+  footer {
+    padding: 25px 20px;
+  }
+
+  footer p {
+    font-size: 12px;
+    letter-spacing: 1px;
+  }
+
+  /* COOKIE LIŠTA */
+
+  #cookie-banner {
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+    padding: 20px;
+  }
+
+  .cookie-wrapper {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+  }
+
+  .cookie-text {
+    font-size: 13px;
+  }
+
+  .cookie-buttons {
+    justify-content: flex-end;
+  }
+
+  .cookie-btn {
+    padding: 11px 20px;
+    font-size: 13px;
+  }
+
+}
+
+
+/* =========================================
+   MENŠÍ TABLETY – 601 až 768 px
+   ========================================= */
+
+@media (min-width: 601px) and (max-width: 768px) {
+
+  section {
+    padding: 45px 25px;
+  }
+
+  /* HERO */
+
+  .hero {
+    min-height: 75vh;
+    padding: 35px 25px;
+  }
+
+  .hero-subtext {
+    max-width: 50%;
+  }
+
+  /* O MNĚ */
+
+  .about {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .about-img-desktop {
+    display: none;
+  }
+
+  .about .about-img-mobile {
+    display: block;
+    width: 55%;
+    max-width: 320px;
+    margin: 20px auto 30px;
+  }
+
+  .about p {
+    font-size: 15px;
+  }
+
+  /* POUKAZY */
+
+  #vouchers {
+    padding: 45px 25px;
+  }
+
+  .voucher-section {
+    grid-template-columns: 1fr;
+    padding: 35px;
+    gap: 25px;
+  }
+
+  .voucher-image {
+    display: none;
+  }
+
+  .voucher-image-mobile {
+    display: block;
+    width: 55%;
+    max-width: 280px;
+    height: auto;
+    margin: 25px auto;
+  }
+
+  .voucher-content h2 {
+    text-align: center;
+    font-size: 34px;
+  }
+
+  .voucher-content > p:not(.voucher-note) {
+    text-align: center;
+  }
+
+  .voucher-detail {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .voucher-btn {
+    display: flex;
+    width: fit-content;
+    margin: 0 auto;
+  }
+
+}
 
   </style>
 
